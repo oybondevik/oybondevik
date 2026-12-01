@@ -3,9 +3,8 @@
 - I have a MSc in Cybernetics and Robotics from NTNU 🦾
 - I'm interested in agricultural robotics and electronics, and I enjoy getting software to work on real hardware 🌿
 - This year I am traveling through Europe in a self-converted campervan! 🚐
-
-<!-- Sceptical to how AI is removing knowledge from educated minds, but still eager to see where the development takes us!-->
 - [Get in touch](mailto:oybondevik@gmail.com) ✉️
+   <!-- Sceptical to how AI is removing knowledge from educated minds, but still eager to see where the development takes us!-->
 
 <!--
 **oybondevik/oybondevik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
